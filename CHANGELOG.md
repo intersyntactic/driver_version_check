@@ -6,7 +6,10 @@
 ## 0.6.0
 
 - Depends on `is_logbook_format` `^0.6.0`, so it resolves beside
-  `is_logbook` 0.13.0. No change to this package's API or checks.
+  `is_logbook` 0.13.0.
+- `TakeBody.parse` and `DriverVersionExpectedBody.parse` read their two
+  lines through one shared helper. They accept and refuse the same bodies
+  as 0.5.0. No change to the public API.
 
 ## 0.5.0
 
