@@ -1,3 +1,8 @@
+## 0.7.0
+
+- Depends on `is_logbook_format` `^0.7.0`. No change to this package's
+  code, API or checks.
+
 ## 0.6.0
 
 - Depends on `is_logbook_format` `^0.6.0`, so it resolves beside
