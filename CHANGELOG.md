@@ -1,3 +1,15 @@
+## 0.8.0
+
+Breaking.
+
+- `TakeBody` and `TakeNonce` are gone from this package. They live in
+  `is_logbook_format` 0.9.0, unchanged in what they accept and refuse;
+  import them from there. `TakeBody.user` is now that package's `UserId`,
+  which refuses the same uids as `is_unix_socket_user_check`'s but is a
+  different type.
+- Depends on `is_logbook_format` `^0.9.0`, and no longer on
+  `is_unix_socket_user_check`.
+
 ## 0.7.0
 
 - Depends on `is_logbook_format` `^0.7.0`. No change to this package's
