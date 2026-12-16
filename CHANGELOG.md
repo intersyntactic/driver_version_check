@@ -1,3 +1,13 @@
+## 0.9.0
+
+Breaking.
+
+- Depends on `is_logbook_vocabulary` `^0.10.0` in place of
+  `is_logbook_format` `^0.9.0`. It is the same code under a new name, but
+  its types (`DriverName`, `UserId` and the rest) are different Dart types
+  from the format's, so a dependent moves to `is_logbook_vocabulary` with
+  this release.
+
 ## 0.8.0
 
 Breaking.
