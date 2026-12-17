@@ -1,3 +1,11 @@
+## 0.10.0
+
+Breaking.
+
+- Depends on `is_logbook_vocabulary` `^0.11.0`. Its types are different
+  Dart types from 0.10.0's, so a dependent moves with this release. This
+  package's own API is unchanged.
+
 ## 0.9.0
 
 Breaking.
